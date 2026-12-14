@@ -84,7 +84,7 @@ pip install -r requirements.txt
 python manage.py migrate
 python manage.py runserver
 ```
-API runs on http://127.0.0.1:8000. Django must stay on port 8000, because the front end forwards its requests there.
+API runs on http://127.0.0.1:8000. Django must stay on port 8000, because the front end forwards its requests there. Opening http://127.0.0.1:8000/ only shows a short message listing the API endpoints; the app itself is on http://localhost:3000.
 
 ### 3. Front end (terminal 2)
 ```
