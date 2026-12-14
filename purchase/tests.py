@@ -81,3 +81,10 @@ class PurchaseViewTests(TestCase):
     def test_post_not_allowed(self):
         response = self.client.post("/api/purchase-table/")
         self.assertEqual(response.status_code, 405)
+
+
+class HomeViewTests(TestCase):
+    def test_home_page_is_not_an_error(self):
+        response = self.client.get("/")
+        self.assertEqual(response.status_code, 200)
+        self.assertIn("/api/purchase-table/", response.json()["endpoints"])
