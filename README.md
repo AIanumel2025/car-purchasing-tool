@@ -120,6 +120,3 @@ On Windows, utilise `python manage.py test`. Run from the repo root with the vir
 5. ULEZ compliance is estimated from the registration date. Check the exact car with TfL.
 6. Depreciation and finance interest are not included.
 7. The SORN and running cost rules are for Great Britain. Northern Ireland differs (for example the first MOT is at 4 years).
-
-## Use of AI
-Claude was used to research the UK vehicle tax tables, DVLA, MOT and SORN rules, TfL charges, the Ofgem price cap and consumer rights when buying a car, and to write code following the structure of the UK Relocation Planner.
