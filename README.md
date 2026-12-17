@@ -2,16 +2,15 @@
 A full stack application that shows what it really costs to buy and run a car in the UK, so you can buy one within your budget.
 
 ## Functionality
-You enter the car (make, model, price, date of first registration, fuel, CO2, engine size), who you are buying it from, and your budget. The tool then works out every government charge and running cost, each with a link to its official source.
+You enter the car (make, model, price, date of first registration, fuel, CO2, engine size), who you are buying it from, and your budget. The tool then works out every government charge and running cost, each with a link to its official source. It then tells you whether you are within budget to buy the car and maintain it over a certain period of time, or not.
 
 ## Purchase
----
 The cost of buying the car on the day:
 1. The price agreed with the seller
 2. The seller's own fees, which depend on the type of seller:
    - Dealer (showroom): admin fee
    - Online dealer: admin fee and delivery fee
-   - Private seller: a vehicle history check (recommended)
+   - Private seller: a vehicle history check (which I recommended)
    - Auction: the buyer's premium (a percentage of the hammer price) and a history check
 3. DVLA fees: £55 first registration fee for a brand new car, or a free change of keeper for a used one
 4. The first 12 months of vehicle tax. Tax never passes from the seller to you, so you pay it before driving away.
@@ -19,28 +18,25 @@ The cost of buying the car on the day:
 The tool shows the total, how much is left in your budget, and the highest price you could pay for a similar car within budget. It also lists your legal rights and the VAT position for the seller you chose (Consumer Rights Act 30 day right to reject, 14 day cancellation online, "buyer beware" for private sellers, and auctions).
 
 ## Running costs
----
 A year by year table, for 1 to 10 years of ownership:
 1. Vehicle tax, based on the date of first registration:
    - before 1 March 2001: by engine size
    - 1 March 2001 to 31 March 2017: by CO2 band A to M
    - from 1 April 2017: first year rate by CO2 (new cars), then the standard rate, plus the expensive car supplement in years 2 to 6 for cars with a list price over £40,000 (£50,000 for electric cars registered from 1 April 2026)
    - historic vehicles (over 40 years old) pay nothing
-2. Insurance (your quote, legally required)
-3. MOT, every year from the car's 3rd birthday
-4. Fuel (miles, mpg and pump price) or electricity for electric cars (miles per kWh and price per kWh)
+2. Insurance (your quote, since that is legally required)
+3. MOT, every year from the car's 3rd anniversary
+4. Fuel (miles, mpg and pump price) or electricity for EVs (miles per kWh and price per kWh)
 5. Servicing, tyres, breakdown cover, parking and other costs (your estimates)
-6. London ULEZ and Congestion Charge, for the days you drive in them
+6. London ULEZ and Congestion Charge, for the days you drive in them (may be optional based on your preferences)
 
 Each year is compared with your yearly running budget.
 
 ## SORN
----
 What you save by declaring the car off the road (Statutory Off Road Notification): the SORN fee (free), the vehicle tax refund for full months left, the tax and insurance you do not pay while off the road, the fines, and the rules.
 
 ## Documents and checks
----
-What you need before you drive the car away (driving licence, insurance, tax, MOT), the documents to get from the seller (V5C logbook and new keeper slip, receipt), and the free government checks to do before you pay (DVLA vehicle enquiry, MOT history).
+What you need before you drive the car away (driving licence, insurance, tax, MOT), the documents to get from the seller (V5C logbook and new keeper slip, receipt), and the free government checks to do before you pay (DVLA vehicle enquiry, MOT history and so on).
 
 Across all tabs:
 1. Every rate and rule carries a link to the official government, DVLA, TfL, Ofgem or legislation page.
